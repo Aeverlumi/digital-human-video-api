@@ -1,0 +1,95 @@
+{
+  "122": {
+    "inputs": {
+      "String": "[0, 0, 0, 0.05, 0, 0.15, 0, 0]"
+    },
+    "class_type": "String",
+    "_meta": {
+      "title": "String"
+    }
+  },
+  "136": {
+    "inputs": {
+      "audio": "中国女1_1 (6).wav"
+    },
+    "class_type": "LoadAudio",
+    "_meta": {
+      "title": "加载音频"
+    }
+  },
+  "137": {
+    "inputs": {
+      "chunk_fade_shape": "linear",
+      "chunk_length": 10,
+      "chunk_overlap": 0.1,
+      "audio": [
+        "136",
+        0
+      ]
+    },
+    "class_type": "AudioSeparation",
+    "_meta": {
+      "title": "AudioSeparation"
+    }
+  },
+  "140": {
+    "inputs": {
+      "text": "“家人们！爱玩 Switch2 的宝子们看过来！是不是总遇到游戏机配件散落一地、出门带不全的糟心情况？今天给你们挖到个宝藏 ——Jemdo 家的 Switch2 游戏收纳包，简直是为咱们游戏党量身定做的神器！”\n“你看它这外观，黑白两个颜色，硬质外壳还带着科技感，拿在手里质感绝了！平时出门往包里一塞，或者拎着这个便携提手，倍儿方便！”\n"
+    },
+    "class_type": "Text Multiline",
+    "_meta": {
+      "title": "Text Multiline"
+    }
+  },
+  "141": {
+    "inputs": {
+      "filename_prefix": "audio/ComfyUI",
+      "audio": [
+        "145",
+        0
+      ]
+    },
+    "class_type": "SaveAudio",
+    "_meta": {
+      "title": "保存音频"
+    }
+  },
+  "145": {
+    "inputs": {
+      "text": [
+        "140",
+        0
+      ],
+      "top_k": 30,
+      "top_p": 0.8,
+      "temperature": 0.8,
+      "num_beams": 3,
+      "max_mel_tokens": 1500,
+      "max_text_tokens_per_sentence": 120,
+      "custom_cuda_kernel": false,
+      "deepspeed": true,
+      "unload_model": true,
+      "emo_alpha": 1,
+      "emo_vector": "",
+      "use_emo_text": false,
+      "emo_text": [
+        "122",
+        0
+      ],
+      "use_random": false,
+      "emo_alpha_s2": 1,
+      "emo_vector_s2": "",
+      "use_emo_text_s2": false,
+      "emo_text_s2": "",
+      "use_random_s2": false,
+      "audio": [
+        "137",
+        3
+      ]
+    },
+    "class_type": "IndexTTS2Run",
+    "_meta": {
+      "title": "IndexTTS2 Run"
+    }
+  }
+}

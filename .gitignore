@@ -1,0 +1,30 @@
+# 环境变量
+.env
+
+# 日志文件
+*.log
+
+# 输出目录
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 测试文件
+test_*.py
+analyze_*.py
+calibrate_*.py
+verify_*.py
+smart_duration.py
+
+# IDE
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.bak

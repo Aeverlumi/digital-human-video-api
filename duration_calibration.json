@@ -1,0 +1,82 @@
+{
+  "chinese": {
+    "avg_rate": 0.2616,
+    "max_rate": 0.817,
+    "min_rate": 0.1563,
+    "p90_rate": 0.7859,
+    "safe_rate": 0.8645,
+    "sample_count": 38,
+    "samples": [
+      {
+        "rate": 0.23644249664429529,
+        "actual": 17.614966,
+        "units": 74.5,
+        "text": "兄弟们！还在为游戏小屏幕不过瘾、外接设备一堆线烦恼吗？今天给你们带来 Jemdo 这款游戏视频采集传"
+      },
+      {
+        "rate": 0.2645826246334311,
+        "actual": 18.044535,
+        "units": 68.2,
+        "text": "”“先看它的画质和流畅度，支持 4K 输入、2K 采集，平时玩 1080P/60Hz 的游戏也完全没"
+      },
+      {
+        "rate": 0.27876729349736384,
+        "actual": 15.861859,
+        "units": 56.9,
+        "text": "而且它带 USB3.0 传输，还有 MS2130 解码芯片，画面推流一点不卡顿，之前我用别的线玩赛车"
+      },
+      {
+        "rate": 0.23562219748305907,
+        "actual": 24.339773,
+        "units": 103.3,
+        "text": "还支持 YUY2 无压缩格式，色彩还原特别真，你看这对比图，跟其他格式比起来，游戏人物的颜色鲜亮多了"
+      },
+      {
+        "rate": 0.2785660578034682,
+        "actual": 24.095964,
+        "units": 86.5,
+        "text": "有了它，边充边玩，电量焦虑直接拜拜！”“接口方面更是贴心，USB 和 Type-C 二合一，想插哪个"
+      }
+    ]
+  },
+  "english": {
+    "avg_rate": 0.2747,
+    "max_rate": 0.3338,
+    "min_rate": 0.2377,
+    "p90_rate": 0.3178,
+    "safe_rate": 0.3495,
+    "sample_count": 25,
+    "samples": [
+      {
+        "rate": 0.2751059782608696,
+        "actual": 12.654875,
+        "units": 46.0,
+        "text": "Hey guys! Still frustrated with tiny game screens "
+      },
+      {
+        "rate": 0.29762083333333333,
+        "actual": 7.500045,
+        "units": 25.2,
+        "text": "First, let's talk about picture quality and smooth"
+      },
+      {
+        "rate": 0.253139378757515,
+        "actual": 12.631655,
+        "units": 49.9,
+        "text": "Like when you're playing Zelda - the small screen "
+      },
+      {
+        "rate": 0.24622825,
+        "actual": 5.909478,
+        "units": 24.0,
+        "text": "Before, I used other cables for racing games and t"
+      },
+      {
+        "rate": 0.317772049689441,
+        "actual": 15.34839,
+        "units": 48.3,
+        "text": "It also supports YUY2 uncompressed format for true"
+      }
+    ]
+  }
+}
